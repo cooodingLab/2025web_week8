@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZOBAA 旅行推薦平台</title>
+  </head>
+  <body>
+    <%- include('./layout/header'); -%>
+
+    <main class="">
+      <section class="banner">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-10">
+              <h2 class="d-inline-block fs-lg-4 fs-5 fw-blod text-primary bg-primary-10 rounded-1 p-lg-5 p-2 mb-4">ZOBAA 旅行推薦平台</h2>
+              <h1 class="fs-lg-display fs-2 fw-bold text-primary mb-lg-7 mb-2">
+                <span class="d-block d-lg-inline">用旅行，</span>
+                <span class="">收藏世界的樣子</span>
+              </h1>
+              <p class="fs-4 text-primary-80 fw-semibold mb-lg-10 mb-7">ZOBAA 整合熱門景點推薦、即時優惠、獨家行程，從比價到訂購，一次完成你的完美出遊計畫。</p>
+
+              <form action="" class="position-relative search-width">
+                <span class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y text-neutral-60 ps-4">
+                    search
+                </span>
+
+                <input type="search" class="form-control navbar-lg-search rounded-4 w-100 py-6 ps-10" id="navbar-lg-search" placeholder="搜尋景點、地點或城市">
+                <button class="btn rounded-4 bg-primary-100 text-white fw-semibold position-absolute top-50 end-0 translate-middle-y py-4 px-5 me-2">
+                    開始探索旅程
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 專屬推薦 -->
+      <section class="recommend py-lg-12 py-10">
+        <div class="container text-white d-lg-flex justify-content-lg-between align-items-lg-center mb-lg-5 mb-10">
+          <h3 class="fs-lg-display fs-2 mb-7">
+            你的<br>
+            專屬推薦
+          </h3>
+          <div class="">
+            <p class="fs-lg-4 fs-6 fw-semibold mb-lg-7 mb-4">
+              來看我們的精選推薦行程，滿意度高達 99.2%<br>
+              給自己一個難忘的旅遊行程吧！
+            </p>
+            <a href="#" class="fs-lg-5 fs-6 fw-semibold">查看全部行程
+              <span class="material-icons-outlined align-bottom ms-2">
+                arrow_forward
+                </span>
+            </a>
+          </div>
+        </div>
+        <div class="container d-flex gap-5 overflow-x-auto">
+          <div class="card text-bg-dark rounded-5 overflow-hidden flex-shrink-0 flex-lg-shrink-1">
+            <img src="/assets/images/index/index_2_1.png" class="card-img h-100" alt="旅遊行程">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h4 class="fs-lg-1 fs-3 fw-semibold mb-2">峇里島渡假漫遊</h4>
+              <p class="fs-lg-5 fs-6 mb-7">精選五星級海灘度假村，專屬私人管家服務，讓您徹底放鬆身心。</p>
+              <button type="button" class="btn btn-light rounded-pill d-flex justify-content-between fw-semibold p-6">訂購行程
+                <span class="material-icons-outlined align-bottom">
+                arrow_forward
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="card text-bg-dark rounded-5 overflow-hidden flex-shrink-0 flex-lg-shrink-1">
+            <img src="/assets/images/index/index_2_2.png" class="card-img h-100" alt="旅遊行程">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h4 class="fs-lg-1 fs-3 fw-semibold mb-2">日本深度賞櫻計畫</h4>
+              <p class="fs-lg-5 fs-6 mb-7">春季限定，東京、京都、大阪賞櫻之旅，體驗日本文化的精髓。</p>
+              <button type="button" class="btn btn-light rounded-pill d-flex justify-content-between fw-semibold p-6">訂購行程
+                <span class="material-icons-outlined align-bottom">
+                arrow_forward
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="card text-bg-dark rounded-5 overflow-hidden flex-shrink-0 flex-lg-shrink-1">
+            <img src="/assets/images/index/index_2_3.png" class="card-img h-100" alt="旅遊行程">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h4 class="fs-lg-1 fs-3 fw-semibold mb-2">紐西蘭雪山探險</h4>
+              <p class="fs-lg-5 fs-6 mb-7">探索南島壯麗的自然風光，體驗各種極限運動和戶外活動。</p>
+              <button type="button" class="btn btn-light rounded-pill d-flex justify-content-between fw-semibold p-6">訂購行程
+                <span class="material-icons-outlined align-bottom">
+                arrow_forward
+                </span>
+              </button>
+            </div>
+          </div>
+          <div class="card text-bg-dark rounded-5 overflow-hidden flex-shrink-0 flex-lg-shrink-1">
+            <img src="/assets/images/index/index_2_4.png" class="card-img h-100" alt="旅遊行程">
+            <div class="card-img-overlay d-flex flex-column justify-content-end">
+              <h4 class="fs-lg-1 fs-3 fw-semibold mb-2">摩洛哥迷幻之旅</h4>
+              <p class="fs-lg-5 fs-6 mb-7">漫步沙漠與古城之間，探索千年文化與色彩繽紛的市集風情。</p>
+              <button type="button" class="btn btn-light rounded-pill d-flex justify-content-between fw-semibold p-6">訂購行程
+                <span class="material-icons-outlined align-bottom ">
+                arrow_forward
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 旅程的第一站 -->
+      <section class="theme-bg py-lg-12 py-10">
+        <div class="container">
+          <div class="row flex-lg-row-reverse justify-content-between align-items-lg-center">
+            <div class="col-lg-4  d-flex justify-content-lg-end mb-lg-0 mb-10">
+              <div class="">
+                <h3 class="fs-lg-display fs-2 fw-bold text-primary mb-7">
+                    ZOBAA!<br> 
+                    踏上旅程的<br>
+                    第一站       
+                </h3>
+                <p class="fs-lg-4 fs-6 fw-semibold text-primary-60">
+                  探索最熱門的旅遊主題，<br> 
+                  從旅人必備攻略到獨家優惠，<br> 
+                  全都為你精挑細選。
+                </p>
+              </div>
+  
+            </div>
+            <div class="col-lg-6 ">
+              <div class="row">
+                <div class=" col-lg-6">
+                  <div class="card mb-lg-6 mb-5" >
+                    <img src="/assets/images/index/index_3_1.png" class="card-img-top" alt="旅遊主題">
+                    <div class="card-body">
+                      <h4 class="">ZOBAA 專屬推薦行程</h4>
+                      <p class="">嚴選深度行程，豐富旅行靈感</p>
+                    </div>
+                  </div>
+                </div>
+                <div class=" col-lg-6">
+                  <div class="card mb-lg-6 mb-5" >
+                    <img src="/assets/images/index/index_3_2.png" class="card-img-top" alt="旅遊主題">
+                    <div class="card-body">
+                      <h4 class="">ZOBAA 專屬推薦行程</h4>
+                      <p class="">嚴選深度行程，豐富旅行靈感</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="row offset-row">
+                <div class=" col-lg-6">
+                  <div class="card mb-lg-6 mb-5" >
+                    <img src="/assets/images/index/index_3_3.png" class="card-img-top" alt="旅遊主題">
+                    <div class="card-body">
+                      <h4 class="">ZOBAA 專屬推薦行程</h4>
+                      <p class="">嚴選深度行程，豐富旅行靈感</p>
+                    </div>
+                  </div>
+                </div>
+                <div class=" col-lg-6">
+                  <div class="card mb-lg-6 mb-5" >
+                    <img src="/assets/images/index/index_3_4.png" class="card-img-top" alt="旅遊主題">
+                    <div class="card-body">
+                      <h4 class="">ZOBAA 專屬推薦行程</h4>
+                      <p class="">嚴選深度行程，豐富旅行靈感</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 靈感地圖 -->
+      <section class="position-relative">
+        <div class="bg-triangle-top"></div>
+        <div class="bg-ideas">
+          <div class="container">
+            <div class="d-flex flex-lg-row flex-column align-items-lg-center justify-content-lg-between mb-lg-11 mb-10">
+              <div class="mb-lg-0 mb-7">
+                <div class="position-relative ">
+                  <img src="/assets/images/index/index_4_1.svg" alt="" class="img-ranking">
+                  <h3 class="fs-lg-display fs-2 fw-bold text-primary-100 mb-7">
+                    今年旅行的<br> 
+                    靈感地圖      
+                  </h3>
+                </div>
+                <div class="d-flex flex-nowrap overflow-x-auto ">
+                  <button class="btn btn-location active text-nowrap me-2">
+                    全部
+                  </button> 
+                  <button class="btn btn-location  text-nowrap me-2">
+                    亞洲
+                  </button> 
+                  <button class="btn btn-location  text-nowrap me-2">
+                    歐洲
+                  </button> 
+                  <button class="btn btn-location  text-nowrap me-2">
+                    美洲
+                  </button> 
+                  <button class="btn btn-location  text-nowrap me-2">
+                    大洋洲
+                  </button> 
+                  <button class="btn btn-location text-nowrap ">
+                    非洲
+                  </button> 
+                </div>
+              </div>
+              <div class="text-lg-end text-start">
+                <p class="fs-lg-4 fs-6 fw-semibold text-primary-100 mb-lg-2 mb-0">來自旅人搜尋、收藏與討論最多的目的地排行榜，</p>
+                <p class="fs-lg-4 fs-6 fw-semibold text-primary-100">一場風格與故事感兼具的靈感旅行，就從這裡開始。</p>
+              </div>
+            </div>
+
+            <div class="">
+              <div class="card border-0 rounded-4 map-width position-relative p-5" >
+                <div class="row g-0">
+                  <div class="col-md-4 mb-lg-0 mb-2">
+                    <!-- 靈感地圖 -->
+                    <div class="img-map rounded-4" style="background-image: url(/assets/images/index/index_4_2.png);"></div>
+                  </div>
+                  <div class="col-md-8">
+                    <div class="card-body ps-lg-9 p-0">
+                      <div class="d-flex mb-2">
+                        <div class="bg-primary-10 text-primary-100 fw-semibold fs-lg-5 fs-6 rounded-3 py-2 px-5 me-2">亞洲</div>
+                        <div class="bg-primary-10 text-primary-100 fw-semibold fs-lg-5 fs-6 rounded-3 py-2 px-5">日本京都</div>
+                      </div>
+                      <h5 class="fs-lg-8 fs-2 fw-bold">走進四季交織的文化時光</h5>
+                      <p class="fs-lg-5 fs-6 text-neutral-80 mb-lg-10 mb-7">穿過紅葉與古寺的交錯，感受從櫻花盛開到秋楓染紅的日式浪漫。</p>
+                      <div class="d-flex flex-lg-row align-items-lg-center flex-column align-items-start mb-lg-10 mb-7">
+                        <div class="bg-primary-10 text-primary-100 fw-semibold fs-lg-5 fs-6 rounded-3 text-nowrap p-2 me-lg-4 mb-lg-0 mb-2">ZOBAA 建議</div>
+                        <p class="mb-0">賞楓最佳時間是 11 月中旬，推薦清水寺和南禪寺一帶</p>
+                      </div>
+                      <button type="button" class="btn btn-dark rounded-pill d-flex justify-content-between align-items-center fw-semibold fs-lg-5 fs-6 w-100 p-6">立即探索魅力古都
+                        <i class="bi bi-arrow-right-circle-fill  fs-2"></i>
+                      </button>
+
+                    </div>
+                  </div>
+                </div>
+                <h4 class="fst-italic text-map ">1</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="bg-triangle-bottom"></div>
+
+      </section>
+
+      <!-- 行程參考 -->
+      <section class="">
+        <div class="py-lg-12 py-10">
+          <div class="container">
+            <h3 class="fs-lg-display fs-2 fw-bold text-primary-100 mb-lg-11 mb-10">
+              搜尋墨爾本嗎？<br> 
+              來點行程參考！     
+            </h3>
+
+            <div class="row d-flex flex-nowrap overflow-x-auto">
+              <div class="col-lg-3 col-9">
+                <div class="card border-0">
+                  <div class="position-relative">
+                    <img src="/assets/images/index/index_5_2.png" class="card-img-top rounded-4 mb-5" alt="行程">
+                    <span class="material-icons-outlined icon-heart text-white">favorite_border</span>
+                  </div>
+                  <div class="card-body p-0">
+                    <div class="pb-5 border-bottom">
+                      <h4 class="journey-title fw-semibold mb-2">【獨家優惠】布萊頓彩色小屋＋森林蒸汽火車一日遊【獨家優惠】布萊頓彩色小屋＋森林蒸汽火車一日遊【獨家優惠】布萊頓彩色小屋＋森林蒸汽火車一日遊</h4>
+                      <div class="d-flex mb-2">
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2 me-2">即買即用</div>
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2">5 天前可免費取消</div>
+                      </div>
+                      <div class="align-bottom fs-6">
+                        <i class="bi bi-star-fill icon-star me-1"></i>
+                        <span class="text-neutral-80 me-1">4.2</span>
+                          <span class="text-neutral-60 pe-4">(333)</span>
+                          <span class="journey-desc text-neutral-80 ps-4">500+ 個已訂購</span> 
+                      </div>
+                    </div>
+                    <div class="pt-6">
+                      <h5 class="text-primary-100 fs-4">NT$ 4,220</h5>
+                      <p class="journey-original-price fs-6 text-decoration-line-through">NT$ 5,220</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-9">
+                <div class="card border-0">
+                  <div class="position-relative">
+                    <img src="/assets/images/index/index_5_3.png" class="card-img-top rounded-4 mb-5" alt="行程">
+                    <span class="material-icons-outlined icon-heart text-white">favorite_border</span>
+                  </div>
+                  <div class="card-body p-0">
+                    <div class="pb-5 border-bottom">
+                      <h4 class="journey-title fw-semibold mb-2">無尾熊動物園＋企鵝歸巢雙享之旅</h4>
+                      <div class="d-flex mb-2">
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2 me-2">即買即用</div>
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2">7 天前可免費取消</div>
+                      </div>
+                      <div class="align-bottom fs-6">
+                        <i class="bi bi-star-fill icon-star me-1"></i>
+                        <span class="text-neutral-80 me-1">4.2</span>
+                          <span class="text-neutral-60 pe-4">(333)</span>
+                          <span class="journey-desc text-neutral-80 ps-4">500+ 個已訂購</span> 
+                      </div>
+                    </div>
+                    <div class="pt-6">
+                      <h5 class="text-primary-100 fs-4">NT$ 3,890</h5>
+                      <p class="journey-original-price fs-6 text-decoration-line-through">NT$ 4,920</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-9">
+                <div class="card border-0">
+                  <div class="position-relative">
+                    <img src="/assets/images/index/index_5_4.png" class="card-img-top rounded-4 mb-5" alt="行程">
+                    <span class="material-icons-outlined icon-heart text-white">favorite_border</span>
+                  </div>
+                  <div class="card-body p-0">
+                    <div class="pb-5 border-bottom">
+                      <h4 class="journey-title fw-semibold mb-2">大洋路經典一日遊｜中文導覽！體驗澳洲最夢幻的海岸線</h4>
+                      <div class="d-flex mb-2">
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2 me-2">中文導覽</div>
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2">5 天前可免費取消</div>
+                      </div>
+                      <div class="align-bottom fs-6">
+                        <i class="bi bi-star-fill icon-star me-1"></i>
+                        <span class="text-neutral-80 me-1">4.2</span>
+                          <span class="text-neutral-60 pe-4">(333)</span>
+                          <span class="journey-desc text-neutral-80 ps-4">500+ 個已訂購</span> 
+                      </div>
+                    </div>
+                    <div class="pt-6">
+                      <h5 class="text-primary-100 fs-4">NT$ 3,690</h5>
+                      <p class="journey-original-price fs-6 text-decoration-line-through">NT$ 4,500</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-3 col-9">
+                <div class="card border-0">
+                  <div class="position-relative">
+                    <img src="/assets/images/index/index_5_2.png" class="card-img-top rounded-4 mb-5" alt="行程">
+                    <span class="material-icons-outlined icon-heart text-white">favorite_border</span>
+                  </div>
+                  <div class="card-body p-0">
+                    <div class="pb-5 border-bottom">
+                      <h4 class="journey-title fw-semibold mb-2">墨爾本市區導覽｜壁畫巷＋隱藏咖啡廳之旅，體驗本地咖啡文化、隱藏小巷拍照</h4>
+                      <div class="d-flex mb-2">
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2 me-2">專業導覽</div>
+                        <div class="bg-primary-10 text-primary-100 fs-6 rounded-3 py-1 px-2">3 天前可免費取消</div>
+                      </div>
+                      <div class="align-bottom fs-6">
+                        <i class="bi bi-star-fill icon-star me-1"></i>
+                        <span class="text-neutral-80 me-1">4.2</span>
+                          <span class="text-neutral-60 pe-4">(333)</span>
+                          <span class="journey-desc text-neutral-80 ps-4">500+ 個已訂購</span> 
+                      </div>
+                    </div>
+                    <div class="pt-6">
+                      <h5 class="text-primary-100 fs-4">NT$ 1,280</h5>
+                      <p class="journey-original-price fs-6 text-decoration-line-through">NT$ 2,480</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="marquee d-flex">
+          <p># ZOBAA # WHERETOGO # TODAY</p>
+        </div>
+
+      </section>
+
+      <!-- 為什麼選擇 ZOBAA ? -->
+      <section class="bg-primary-40 py-lg-12 py-10">
+        <div class="container">
+          <img src="/assets/images/index/index_6_1.png" alt="把旅行變成生活的養分" class="img-fluid mb-lg-7 mb-2">
+          <div class="d-flex flex-lg-row justify-content-lg-between flex-column rounded-4 bg-reason p-lg-9 p-7">
+            <div class="">
+              <h3 class="fs-lg-8 fs-7 text-primary-100 mb-lg-7 mb-5">為什麼選擇 ZOBAA ?</h3>
+              <p class="text-neutral-80 mb-7">不只是帶你抵達目的地，更在每一次出發前，替你預想所有細節。<br> ZOBAA 希望你能放心探索世界，把記憶留給旅程本身。</p>
+              <button type="button" class="btn btn-dark rounded-pill d-flex align-items-center justify-content-between fw-semibold fs-lg-4 fs-6 d-lg-inline-block d-none py-lg-8 py-6 px-lg-9 px-7 ">立即探索我們的精心旅程
+                <i class="bi bi-arrow-right-circle-fill fs-2 ms-5"></i>
+              </button>
+            </div>
+
+            <div class="d-flex flex-lg-row flex-column mb-lg-0 mb-7">
+              <div class="rounded-3 bg-white reason-box p-lg-9 p-7 me-lg-5 mb-lg-0 mb-5">
+                <h5 class="text-primary-100 fs-lg-8 fs-2">8 年</h5>
+                <p class="text-primary-80 fs-lg-4">旅遊企劃經驗</p>
+              </div>
+              <div class="rounded-3 bg-white reason-box p-lg-9 p-7 me-lg-5 mb-lg-0">
+                <h5 class="text-primary-100 fs-lg-8 fs-2">30,000</h5>
+                <p class="text-primary-80 fs-lg-4">旅人五星好評</p>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-dark rounded-pill d-flex align-items-center justify-content-between fw-semibold fs-lg-4 fs-6 d-block d-lg-none py-lg-8 py-6 px-lg-9 px-7 ">立即探索我們的精心旅程
+              <i class="bi bi-arrow-right-circle-fill fs-2 ms-5"></i>
+            </button>
+          </div>
+        </div>
+
+      </section>
+
+
+    </main>
+    
+
+    <%- include('./layout/footer'); -%>
+
+    <script type="module" src="../main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+.air-datepicker-body--day-name{
+    color: $neutral-80;
+}
+.air-datepicker-cell {
+    font-weight: bold;
+}
+.air-datepicker-cell.-selected-,.air-datepicker-cell.-selected-.-current- {
+    background-color: $primary-10;
+    color: $black;
+}
+.air-datepicker-cell.-selected-.-focus- {
+    background-color: $primary-10;
+}
+.air-datepicker-cell.-current- {
+     color: $black;
+}
+.air-datepicker-cell.-disabled- {
+    text-decoration: line-through;
+    font-weight: normal;
+}
+.air-datepicker-nav--title{
+    order: -1;
+    margin-right: auto;
+}
+.air-datepicker{
+    width: 100%;
+}

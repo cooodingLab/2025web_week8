@@ -1,0 +1,33 @@
+.bg-header{
+  background-color: rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+.bg-header.scrolled {
+  border-bottom: 0.5px solid #ECECEC;
+  background-color: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.logo{
+  height: 30px;
+}
+
+.cart-tag{
+  width: 16px;
+  height: 16px;
+  line-height: 1.333;
+}
+
+.navbar-lg-search{
+  width: 400px;
+}
+
+.img-user{
+  width: 32px;
+  height: 32px;
+}
+
+.navbar-toggler:focus{ 
+  box-shadow: none;
+  outline: 0;
+}

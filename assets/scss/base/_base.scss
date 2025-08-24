@@ -1,0 +1,34 @@
+/* 標籤的基本樣式 */
+// *{
+//     outline: 1px solid #ff0000;
+// } 
+body{
+    letter-spacing: 0.02em;
+    font-family: "Noto Sans TC", "Poppins", system-ui, BlinkMacSystemFont, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji",
+    "Microsoft JhengHei","Segoe UI", "Microsoft JhengHei", Roboto, "Helvetica Neue", Arial, sans-serif; 
+} 
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    display: inline-block;
+    text-decoration: none;
+}
+
+// 響應式斷點設定
+@mixin pc{
+  @media(min-width: 992px){
+	  @content;
+  }
+}
+
+@mixin mobile{
+  @media(max-width: 991.98px){
+	  @content;
+  }
+}

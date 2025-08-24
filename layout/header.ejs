@@ -1,0 +1,142 @@
+<nav class="navbar bg-header fixed-top py-lg-5 py-4">
+  <div class="container position-relative">
+    <div class="d-flex align-items-center me-auto">
+        <a class="navbar-brand p-0 me-7" href="index">
+            <img src="/assets/images/header/LOGO.png" alt="logo" class="logo">
+        </a>
+        <form action="" class="position-relative d-none d-lg-block">
+            <span class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y text-neutral-60 ps-4">
+                search
+            </span>
+            <input type="search" class="form-control navbar-lg-search rounded-1 py-2 ps-10" id="navbar-lg-search" placeholder="搜尋景點、地點或城市">
+        </form>
+    </div>
+
+    <div class="position-absolute start-0 end-0 bg-white z-1 px-4 ">
+        <div class="collapse" id="collapseExample">
+            <div class="d-flex align-items-center">
+                <form action="" class="position-relative w-100 ">
+                    <span class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y text-neutral-60 ps-4">
+                        search
+                    </span>
+                    <input type="search" class="form-control rounded-1 py-2 ps-10" id="exampleFormControlInput1" placeholder="搜尋景點、地點或城市">
+                </form>
+                <button type="button" class="btn border-0 rounded-4 p-2 ms-1" data-bs-toggle="collapse" data-bs-target="#collapseExample">
+                    <span class="material-icons-outlined align-bottom ">
+                        close
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <button type="button"  class="btn border-0 d-lg-none p-2" data-bs-toggle="collapse" data-bs-target="#collapseExample">
+        <span class="material-icons-outlined align-bottom">
+            search
+        </span>
+    </button>
+
+    <!-- 已登入 -->
+    <a href="#" class="btn border-0 py-2 me-lg-5">
+        <span class="position-relative">
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-alert cart-tag p-0 ">
+                2
+            </span>
+            <span class="material-icons-outlined align-bottom">
+                shopping_cart
+            </span>
+        </span>
+    </a>
+
+    <!-- 未登入 -->
+    <!-- <a href="#" class="btn border-0 py-2">
+      <span class="material-icons-outlined align-bottom">
+          shopping_cart
+      </span>
+    </a> -->
+
+    <button class="btn border-0 d-block d-lg-none p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="material-icons-outlined align-bottom">
+            menu
+        </span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <!-- 已登入 -->
+        <!-- <div class="offcanvas-body">
+          <div class="d-flex flex-column vh-100 px-7">
+            <div class="d-flex align-items-center pb-5 border-bottom mb-5">
+              <img src="/assets/images/share/share_user_1.png" alt="用戶照片" class="img-user">
+              <div class="ms-2">
+                <h4 class="text-primary-100 fw-semibold mb-0">Jessica</h4>
+                <p class="text-neutral-80 mb-0">jessica.yen@gamil.com</p>
+              </div>
+            </div>
+
+            <div class="flex-grow-1">
+              <ul class="list-unstyled ">
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">article</span>
+                    訂單管理
+                  </a>
+                </li>
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">favorite_border</span>
+                    我的收藏
+                  </a>
+                </li>
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">settings</span>
+                    帳號設定
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="fs-6 text-neutral-80 py-4 mb-7">
+              <span class="material-icons-outlined align-middle me-2">logout</span>
+              登出
+            </div>
+          </div>
+        </div> -->
+
+        <!-- 未登入 -->
+        <div class="offcanvas-body">
+          <div class="d-flex flex-column vh-100 px-7">
+            <div class="d-flex align-items-center pb-5 border-bottom mb-5">
+              <img src="/assets/images/share/share_user_2.png" alt="用戶照片" class="img-user">
+              <div class="ms-2">
+                <h4 class="text-primary-100 fw-semibold mb-0">訪客</h4>
+                <p class="text-neutral-80 mb-0">未登入</p>
+              </div>
+            </div>
+
+            <div class="flex-grow-1">
+              <h4 class="fs-4 text-primary-100 fw-semibold mb-1">歡迎來到 ZOBAA</h4>
+              <p class="text-neutral-80">加入會員即可立即訂購、收藏行程，並享相關優惠好禮。</p>
+            </div>
+
+            <button class="btn rounded-4 bg-primary-100 text-white fw-semibold py-5 w-100 mb-7">
+              登入/註冊
+            </button>    
+          </div>
+        </div>
+    </div>
+
+      <!-- 未登入 -->
+      <!-- <button class="btn border rounded-4 bg-primary-100 text-white fw-semibold py-5 px-9 ms-5">
+        登入/註冊
+      </button>     -->
+      <!-- 已登入-客戶圖片 -->
+      <a href="#" class="text-decoration-none text-dark d-lg-inline-block d-none">
+        <img src="/assets/images/share/share_user_1.png" alt="name" class=" img-user rounded-circle border me-2">
+        <span class="text-primary-100 fw-semibold">Jessica</span>
+      </a>
+
+  </div>
+</nav>

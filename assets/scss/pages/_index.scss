@@ -1,0 +1,210 @@
+.banner{
+  background-image: url("/assets/images/index/index_1_1.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding-top: 300px;
+    @include mobile{
+		  padding-top: 112px;
+	};
+}
+
+.recommend{
+  background-color: #221f1e;
+  .card{
+    width: 277px;
+    @include pc{
+		  width: 25%;
+      max-width: 416px;
+      height: 600px;
+      transition: width 0.5s;
+      &:hover{
+        width: 100%;
+      }
+	  };
+  }
+}
+
+.offset-row{
+  @include pc{
+      transform: translateX(80px);
+	};
+}
+
+.search-width{
+  width: 100%;
+  @include pc{
+      width: 720px;
+	};
+}
+
+.theme-bg{
+  @include pc{
+    background-image: url("/assets/images/index/index_3_bg.svg");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+	};
+}
+
+.bg-triangle-top{
+  position: absolute;
+  top: -40px;
+  right: 0;
+  width: 100%;
+  height: 80px; 
+  background-color: $primary-10; 
+  transform: skewY(-2deg); 
+  @include mobile{
+    transform: skewY(-4deg); 
+	};
+}
+
+.bg-triangle-bottom{
+  position: absolute;
+  bottom: -40px;
+  right: 0;
+  width: 100%;
+  height: 80px; 
+  background-color: $primary-10; 
+  transform: skewY(-2deg); 
+    @include mobile{
+    transform: skewY(-4deg); 
+	};
+}
+
+.bg-ideas {
+  background-color: $primary-10; 
+  padding-top: 152px;
+  padding-bottom: 200px;
+  @include mobile{
+    padding-top: 32px;
+    padding-bottom: 80px;
+	};
+}
+
+.btn-location{
+  background-color: #fff;
+  color: $primary-100;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+.btn-location.active,.btn-location:hover{
+  background-color: $primary-100;
+  color: #fff;
+}
+
+.img-ranking{
+  position: absolute;
+  left: 329px;
+  top: -45px;
+  @include mobile{
+    height: 60px;
+    left: 140px;
+    top: -32px;
+	};
+}
+
+.map-width{
+  width: 746px;
+  @include mobile{
+    width: 312px;
+	};
+}
+
+.img-map{
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100%;
+  @include mobile{
+    height: 200px;
+	};
+}
+
+.text-map{
+  font-size:200px;
+  color: #DFD2CD;
+  font-family: 'Poppins', sans-serif;
+  position: absolute;
+  top: -100px;
+  left: 20px;
+  @include mobile{
+    font-size:100px;
+    top: -40px;
+    left: 16px;
+	};
+}
+
+.journey-title {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;        // 限制顯示 2 行
+    line-clamp: 2;  
+    -webkit-box-orient: vertical; // 垂直排列
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: 48px;
+}
+
+.icon-star{
+  color: #F6BD2B;
+}
+
+.journey-desc{
+  border-left: 1px solid $neutral-40;
+}
+
+.journey-original-price{
+  color: #808080;
+}
+
+.icon-heart{
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+
+.marquee {
+  overflow: hidden;
+  font-family: "Poppins", serif;
+  p {
+    color: #f3eeec;
+    font-size: 130px;
+    font-weight: bold;
+    white-space: nowrap;
+    
+    animation-name: marquee;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-timing-function: linear;
+    @keyframes marquee {
+      from {
+        transform: translateX(-25%);
+      }
+      to {
+        transform: translateX(0%);
+      }
+    }
+  }
+}
+
+.bg-reason{
+  background-color:rgba($primary-10, $alpha: 0.5);
+}
+
+.reason-box{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 300px;
+  @include mobile{
+    width: 100%;
+	};
+
+}
+
+
+
