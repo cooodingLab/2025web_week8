@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Air Datepicker  -->
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/air-datepicker@3.6.0/air-datepicker.css"
+/>
+    <title>行程介紹</title>
+    <script type="module" crossorigin src="/2025web_week8/assets/main-BDRakDsX.js"></script>
+    <link rel="stylesheet" crossorigin href="/2025web_week8/assets/main-Bp0P-CaQ.css">
+  </head>
+  <body>
+    <nav class="navbar bg-header fixed-top py-lg-5 py-4">
+  <div class="container position-relative">
+    <div class="d-flex align-items-center me-auto">
+        <a class="navbar-brand p-0 me-7" href="index">
+            <img src="/2025web_week8/assets/LOGO-BUKvHPu9.png" alt="logo" class="logo">
+        </a>
+        <form action="" class="position-relative d-none d-lg-block">
+            <span class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y text-neutral-60 ps-4">
+                search
+            </span>
+            <input type="search" class="form-control navbar-lg-search rounded-1 py-2 ps-10" id="navbar-lg-search" placeholder="搜尋景點、地點或城市">
+        </form>
+    </div>
+
+    <div class="position-absolute start-0 end-0 bg-white z-1 px-4 ">
+        <div class="collapse" id="collapseExample">
+            <div class="d-flex align-items-center">
+                <form action="" class="position-relative w-100 ">
+                    <span class="material-icons-outlined align-bottom position-absolute top-50 start-0 translate-middle-y text-neutral-60 ps-4">
+                        search
+                    </span>
+                    <input type="search" class="form-control rounded-1 py-2 ps-10" id="exampleFormControlInput1" placeholder="搜尋景點、地點或城市">
+                </form>
+                <button type="button" class="btn border-0 rounded-4 p-2 ms-1" data-bs-toggle="collapse" data-bs-target="#collapseExample">
+                    <span class="material-icons-outlined align-bottom ">
+                        close
+                    </span>
+                </button>
+            </div>
+        </div>
+    </div>
+    <button type="button"  class="btn border-0 d-lg-none p-2" data-bs-toggle="collapse" data-bs-target="#collapseExample">
+        <span class="material-icons-outlined align-bottom">
+            search
+        </span>
+    </button>
+
+    <!-- 已登入 -->
+    <a href="#" class="btn border-0 py-2 me-lg-5">
+        <span class="position-relative">
+            <span class="position-absolute top-0 start-100 translate-middle badge rounded-circle bg-alert cart-tag p-0 ">
+                2
+            </span>
+            <span class="material-icons-outlined align-bottom">
+                shopping_cart
+            </span>
+        </span>
+    </a>
+
+    <!-- 未登入 -->
+    <!-- <a href="#" class="btn border-0 py-2">
+      <span class="material-icons-outlined align-bottom">
+          shopping_cart
+      </span>
+    </a> -->
+
+    <button class="btn border-0 d-block d-lg-none p-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+        <span class="material-icons-outlined align-bottom">
+            menu
+        </span>
+    </button>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <!-- 已登入 -->
+        <!-- <div class="offcanvas-body">
+          <div class="d-flex flex-column vh-100 px-7">
+            <div class="d-flex align-items-center pb-5 border-bottom mb-5">
+              <img src="/assets/images/share/share_user_1.png" alt="用戶照片" class="img-user">
+              <div class="ms-2">
+                <h4 class="text-primary-100 fw-semibold mb-0">Jessica</h4>
+                <p class="text-neutral-80 mb-0">jessica.yen@gamil.com</p>
+              </div>
+            </div>
+
+            <div class="flex-grow-1">
+              <ul class="list-unstyled ">
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">article</span>
+                    訂單管理
+                  </a>
+                </li>
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">favorite_border</span>
+                    我的收藏
+                  </a>
+                </li>
+                <li class="fs-6 text-neutral-80 py-4">
+                  <a href="#" class="">
+                    <span class="material-icons-outlined align-middle me-2">settings</span>
+                    帳號設定
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div class="fs-6 text-neutral-80 py-4 mb-7">
+              <span class="material-icons-outlined align-middle me-2">logout</span>
+              登出
+            </div>
+          </div>
+        </div> -->
+
+        <!-- 未登入 -->
+        <div class="offcanvas-body">
+          <div class="d-flex flex-column vh-100 px-7">
+            <div class="d-flex align-items-center pb-5 border-bottom mb-5">
+              <img src="data:image/png;base64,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" alt="用戶照片" class="img-user">
+              <div class="ms-2">
+                <h4 class="text-primary-100 fw-semibold mb-0">訪客</h4>
+                <p class="text-neutral-80 mb-0">未登入</p>
+              </div>
+            </div>
+
+            <div class="flex-grow-1">
+              <h4 class="fs-4 text-primary-100 fw-semibold mb-1">歡迎來到 ZOBAA</h4>
+              <p class="text-neutral-80">加入會員即可立即訂購、收藏行程，並享相關優惠好禮。</p>
+            </div>
+
+            <button class="btn rounded-4 bg-primary-100 text-white fw-semibold py-5 w-100 mb-7">
+              登入/註冊
+            </button>    
+          </div>
+        </div>
+    </div>
+
+      <!-- 未登入 -->
+      <!-- <button class="btn border rounded-4 bg-primary-100 text-white fw-semibold py-5 px-9 ms-5">
+        登入/註冊
+      </button>     -->
+      <!-- 已登入-客戶圖片 -->
+      <a href="#" class="text-decoration-none text-dark d-lg-inline-block d-none">
+        <img src="/2025web_week8/assets/share_user_1-cp2HwrEX.png" alt="name" class=" img-user rounded-circle border me-2">
+        <span class="text-primary-100 fw-semibold">Jessica</span>
+      </a>
+
+  </div>
+</nav>
+    <main class="">
+      <div class="container py-12">
+        <div class="accordion" id="accordionExample">
+          <div class="accordion-item">
+            <p class="p-lg-7 p-5">熱門選擇</p>
+            <div class="p-lg-7 p-5">
+              <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                Accordion Item #1
+              </button>
+            </div>
+            
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <div id="airDatepicker"></div>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Accordion Item #2
+              </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Accordion Item #3
+              </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+              <div class="accordion-body">
+                <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    
+
+    
+
+    <!-- Air Datepicker -->
+    <script src="https://cdn.jsdelivr.net/npm/air-datepicker@3.6.0/air-datepicker.js"></script> 
+    
+  </body>
+</html>
